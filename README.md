@@ -4,6 +4,14 @@
 
 整个程序就一个可执行文件 + 一个 `config.json`，不需要数据库、不需要前端构建、不需要反向代理。
 
+面向个人用户。
+
+- 登陆界面
+<img width="531" height="297" alt="image" src="https://github.com/user-attachments/assets/efa20c54-8fae-45a3-9f2a-47fdd2b80d2e" />
+
+- 下载界面
+<img width="946" height="363" alt="image" src="https://github.com/user-attachments/assets/826bbf26-11b6-40ec-9220-f13a5730f526" />
+
 ---
 
 ## 功能特性
@@ -19,6 +27,7 @@
 
 **网页面板**
 
+- 配置简单，通过跟btweb程序同文件夹下的 **config.json** 文件来配置
 - 登录鉴权（Cookie 会话，7 天有效）
 - 每秒刷新的实时状态：进度条、已下/总大小、↓/↑ 速率、已连接 Peer 数、种子数、状态标签
 - 顶栏常驻显示**磁盘剩余空间 / 总量 / 使用率**（进度条）
