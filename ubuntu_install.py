@@ -1,3 +1,9 @@
+# 使用说明
+# 使用这个脚本之前需要先创建文件夹/usr/local/btweb/
+# 然后把可执行文件btweb放到/usr/local/btweb/之后，再执行这个脚本
+# 
+# 执行完成后，后续可以通过systemctl restart btweb 来重启btweb服务
+#
 #!/usr/bin/env python3
 import subprocess
 import os
