@@ -69,8 +69,6 @@ data/                    下载目录（storage_dir）
 main.go
 disk_unix.go     // 磁盘空间：Linux / macOS / BSD
 disk_windows.go  // 磁盘空间：Windows
-go.mod
-go.sum
 ```
 
 > 需要 **Go 1.26.12 或更高版本**（`anacrolix/torrent v1.66.2` 的要求）。Go 1.21+ 默认 `GOTOOLCHAIN=auto`，版本不够时会自动下载新版工具链。
