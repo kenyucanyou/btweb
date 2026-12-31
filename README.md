@@ -75,9 +75,12 @@ go.sum
 
 > 需要 **Go 1.26.12 或更高版本**（`anacrolix/torrent v1.66.2` 的要求）。Go 1.21+ 默认 `GOTOOLCHAIN=auto`，版本不够时会自动下载新版工具链。
 
-拉依赖：
+拉依赖：进入main.go文件所在的目录
 
-```bash
+```bash逐行执行
+go mod init btweb
+go get github.com/anacrolix/torrent@v1.66.2
+go get golang.org/x/time/rate
 go mod tidy
 ```
 
